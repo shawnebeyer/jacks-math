@@ -1,2 +1,26 @@
+:root {
+  --color-background: 247 247 255; /* #F7F7FF */
+  --color-text-main: 61 59 142; /* #3D3B8E */
+  --color-text-secondary: 139 137 199; /* #8B89C7 */
+  --color-primary: 87 85 254; /* #5755FE */
+  --color-accent: 255 171 112; /* #FFAB70 */
+  --color-success: 82 216 123; /* #52D87B */
+  --color-failure: 255 100 100; /* #FF6464 */
+  --color-ui: 227 227 248; /* #E3E3F8 */
+}
+
 @import "tailwindcss";
 /* @import "tailwindcss/preflight"; */
+
+@theme inline {
+  --font-main: var(--font-fuzzy-bubbles);
+}
+
+@theme {
+  --color-background: --color-background;
+  --color-primary: --color-text-main;
+  --color-accent: --color-text-secondary;
+  --color-success: --color-success;
+  --color-failure: --color-failure;
+  --color-ui: --color-ui;
+}

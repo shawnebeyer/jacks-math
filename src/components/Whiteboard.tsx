@@ -51,8 +51,8 @@ const Whiteboard = () => {
   return (
     <div className="touch-none rounded-lg border-2 border-slate-200 bg-white">
       <Stage
-        width={350}
-        height={200}
+        width={750}
+        height={400}
         onMouseDown={handleMouseDown}
         onMouseMove={handleMouseMove}
         onMouseUp={handleMouseUp}
